@@ -2,3 +2,8 @@ employee_id,name,department,role,joining_date,manager,status,offer_letter,docume
 EMP004,Rajat Sharma,Sales,Junior Sales Rep,2026-05-12,Satish Sahu,Completed,True,True,True,True,True,True
 EMP005,Shalini Kevlani,Marketing,Assistant Marketing Head,2026-05-12,,In Progress,False,False,False,True,False,True
 EMP006,Ravish Shastri,Finance,Lower Division Clerk,2026-05-12,Mathews Anthony,In Progress,True,False,True,False,False,False
+EMP007,Anulata Nair,HR,Assistant Recruiter,2026-05-10,Sashi Mistri,In Progress,True,True,True,False,True,False
+EMP008,Himanshu Rastogi,Finance,Auditor,2026-05-01,Renuka Mehta,In Progress,True,True,False,False,False,False
+EMP009,Latika Biswa,Engineering,Developer,2026-05-05,Hemant Kumar,Pending,False,False,False,False,False,False
+EMP010,Pranita Limbu,Sales,Sales Coordinator,2026-05-12,Himesh Deshmukh,Pending,False,False,False,False,False,False
+EMP011,Ritesh Chawan,Engineering,QA Tester,2026-05-08,Renuka M,Completed,True,True,True,True,True,True

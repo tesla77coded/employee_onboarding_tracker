@@ -7,7 +7,7 @@ st.title("HR Dashboard")
 df = load_employees()
 
 if df.empty:
-    st.warning("No employee records found.")
+    st.warning("No employee records found. Add employees from the Add Employee page.")
 
 else:
     total_employees = len(df)
