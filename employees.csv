@@ -1,1 +1,3 @@
 employee_id,name,department,role,joining_date,manager,status,offer_letter,documents_received,bgv_completed,laptop_assigned,email_created,orientation_completed
+EMP004,Rajat Sharma,Sales,Junior Sales Rep,2026-05-12,Satish Sahu,Pending,False,False,False,False,False,False
+EMP005,Shalini Kevlani,Marketing,Assistant Marketing Head,2026-05-12,,Pending,False,False,False,False,False,False
