@@ -35,3 +35,18 @@ def save_employee(employee_data):
     df = pd.concat([df, new_employee], ignore_index=True)
 
     df.to_csv(CSV_FILE, index=False)
+
+
+def update_employee(employee_id, updated_data):
+
+    df = load_employees()
+
+    employee_index = df[df["employee_id"] == employee_id].index
+
+    if len(employee_index) > 0:
+        index = employee_index[0]
+
+        for key, value in updated_data.items():
+            df.at[index, key] = value
+
+        df.to_csv(CSV_FILE, index=False)

@@ -7,7 +7,7 @@ df = load_employees()
 
 total_employees = len(df)
 
-pending_onboarding = len(df[df["status"] == "Pending"])
+pending_onboarding = len(df[df["status"] != "Completed"])
 
 completed_onboarding = len(df[df["status"] == "Completed"])
 
